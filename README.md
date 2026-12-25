@@ -1,17 +1,21 @@
-# scamshield
 
-A new Flutter project.
+# ScamShield 🛡️
 
-## Getting Started
+An Android app that detects SMS scams on the device, without internet.
 
-This project is a starting point for a Flutter application.
+## Problem
+Many people lose money to fake KYC, UPI and courier messages.
 
-A few resources to get you started if this is your first Flutter project:
+## Features
+- Real-time SMS scam detection
+- Detects KYC, courier, UPI, OTP and malicious APK link scams
+- Explains why a message is suspicious
+- English, Tamil and Hindi support
+- Quick access to the 1930 cyber crime helpline
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Tech Stack
+Flutter (Dart), TensorFlow Lite
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to Run
+    flutter pub get
+    flutter run
